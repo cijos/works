@@ -63,6 +63,24 @@
   .btn.ghost { border: 1px solid var(--line); color: var(--text); }
   .private { font-size: .85rem; color: var(--muted); display: inline-flex; align-items: center; gap: 6px; padding: 9px 0; }
 
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .avail { display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 5px 12px; border-radius: 999px; margin-bottom: 6px; }
+  .avail::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+
+  section.hire { padding: 20px 0 56px; scroll-margin-top: 16px; }
+  section.hire h2.title { font-family: Fraunces, Georgia, serif; font-size: clamp(1.7rem, 4vw, 2.3rem); margin: 8px 0 10px; }
+  .services { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; margin-top: 24px; }
+  .svc { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px; }
+  .svc h3 { margin: 0; font-size: 1.05rem; }
+  .svc p { margin: 0; color: var(--muted); font-size: .93rem; }
+  .svc .eg { font-size: .82rem; color: var(--muted); margin-top: auto; padding-top: 6px; border-top: 1px dashed var(--line); }
+  .how { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px 24px; margin: 28px 0 0; padding: 0; list-style: none; counter-reset: s; }
+  .how li { counter-increment: s; font-size: .93rem; color: var(--muted); }
+  .how li b { display: block; color: var(--text); }
+  .how li b::before { content: counter(s) ". "; color: var(--accent); }
+  .contact { margin-top: 30px; background: var(--accent-soft); border-radius: 16px; padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; }
+  .contact p { margin: 0; font-weight: 600; }
+
   footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: .9rem; }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
 
@@ -90,6 +108,10 @@
       <div><b>3</b><span>Android apps</span></div>
       <div><b>Offline-first</b><span>syncs when online</span></div>
       <div><b>UPI</b><span>payments built in</span></div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#hire">Hire me for your project</a>
+      <a class="btn ghost" href="https://github.com/cijos" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </div>
 </header>
@@ -246,10 +268,67 @@
 
 </main>
 
+<section class="hire" id="hire">
+  <div class="wrap">
+    <div class="avail">Available for freelance work</div>
+    <h2 class="title">What I can build for you</h2>
+    <p class="lede">Small, practical software that a business uses every day. I take fixed-price jobs, from a one-day fix to a full app.</p>
+
+    <div class="services">
+      <div class="svc">
+        <h3>Billing &amp; stock apps</h3>
+        <p>Billing, stock, expenses and profit for a shop, restaurant or stall. Works offline on phone and PC, as a web app or an Android app, with UPI QR payments.</p>
+        <div class="eg">Like: Merlion, Fabric Affair</div>
+      </div>
+      <div class="svc">
+        <h3>Online shops &amp; order sites</h3>
+        <p>A fast product or menu website on your own domain, with orders sent to WhatsApp and UPI payment. Cheap or free hosting.</p>
+        <div class="eg">Like: fabricaffair.store, Merlion pre-order</div>
+      </div>
+      <div class="svc">
+        <h3>Android apps</h3>
+        <p>Native Kotlin apps for field work: barcode and QR scanning, photos, offline data and Excel/CSV export.</p>
+        <div class="eg">Like: Solar Material Tracker</div>
+      </div>
+      <div class="svc">
+        <h3>Maps &amp; dashboards</h3>
+        <p>Turn a list of Google Maps links, addresses or coordinates into an interactive map of your sites, customers or projects.</p>
+        <div class="eg">Like: Solwatt projects map</div>
+      </div>
+      <div class="svc">
+        <h3>Automation &amp; scripts</h3>
+        <p>Remove repetitive work: social media auto-posting, scheduled reports, data clean-up, Google Forms and Sheets helpers, GitHub Actions.</p>
+        <div class="eg">Like: GPS Form, daily app reports</div>
+      </div>
+      <div class="svc">
+        <h3>Self-hosting &amp; servers</h3>
+        <p>Run your apps on your own Raspberry Pi, home PC or a free cloud server: Docker, secure remote access, HTTPS and nightly backups.</p>
+        <div class="eg">Like: the server behind all the apps above</div>
+      </div>
+    </div>
+
+    <ol class="how">
+      <li><b>Tell me the problem</b>A message or a short call. No technical terms needed.</li>
+      <li><b>Fixed quote</b>A clear price and delivery date before any work starts.</li>
+      <li><b>Working preview early</b>You try it on your own phone within days, not weeks.</li>
+      <li><b>Handover &amp; support</b>Code, logins and a short guide are yours, with fixes after launch.</li>
+    </ol>
+
+    <div class="contact">
+      <p>Have a small job or a big idea? Let's talk.</p>
+      <div class="links" style="margin:0;padding:0">
+        <a class="btn primary" href="https://wa.me/918075557217?text=Hi%20Cijo%2C%20I%20saw%20your%20works%20page%20and%20have%20a%20project%20in%20mind." target="_blank" rel="noopener">WhatsApp +91 80755 57217</a>
+        <a class="btn ghost" href="tel:+918075557217">Call</a>
+        <a class="btn ghost" href="https://github.com/cijos" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <span>Built by Cijo · Kerala, India</span>
-    <span>Want something like this for your business? <a href="https://github.com/cijos" target="_blank" rel="noopener">github.com/cijos</a></span>
+    <span>Want something like this for your business? <a href="#hire">Let's talk</a> · <a href="https://github.com/cijos" target="_blank" rel="noopener">github.com/cijos</a></span>
   </div>
 </footer>
 </body>
