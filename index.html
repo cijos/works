@@ -104,8 +104,8 @@
     <p class="lede">Online shops, pre-order sites, billing and stock apps that work offline on phone, PC and Android, and maps
       that show work done. All of these are live and used every day.</p>
     <div class="stats">
-      <div><b>7</b><span>projects live</span></div>
-      <div><b>3</b><span>Android apps</span></div>
+      <div><b>8</b><span>projects live</span></div>
+      <div><b>4</b><span>Android apps</span></div>
       <div><b>Offline-first</b><span>syncs when online</span></div>
       <div><b>UPI</b><span>payments built in</span></div>
     </div>
@@ -250,6 +250,29 @@
   </article>
 
   <article class="work">
+    <div class="shot phones" tabindex="0" aria-label="Job tracker screens (sample data)">
+      <figure><img src="img/jobs-matches.jpg" alt="Full-time jobs list: each job with a match score, the skills that matched, Remote and visa tags, and Skip or Interested buttons" loading="lazy" /><figcaption>Daily matches</figcaption></figure>
+      <figure><img src="img/jobs-detail.jpg" alt="Job page: title, company, match score 96, why it matched, and status buttons from Interested to Offer" loading="lazy" /><figcaption>Job &amp; status</figcaption></figure>
+      <figure><img src="img/jobs-applied.jpg" alt="My applications: counts of applied, interviewing and offers, upcoming interview and follow-up, jobs grouped by stage" loading="lazy" /><figcaption>Applications &amp; interviews</figcaption></figure>
+      <figure><img src="img/jobs-resume.jpg" alt="Resume section: new skills found in the uploaded resume, skills already in the profile, and skills not in the resume" loading="lazy" /><figcaption>Skills from resume</figcaption></figure>
+    </div>
+    <div class="body">
+      <div class="kind">Job aggregator &amp; application tracker · web + Android</div>
+      <h2>Job search tracker</h2>
+      <p>Every morning at 4 AM a small home server collects new job openings from many places, scores each one against my skills, and has the best matches waiting on my phone, with a notification. I decide what to apply for and track every application through to the offer.</p>
+      <ul class="points">
+        <li>Reads free job feeds and the careers sites of 40+ companies and banks directly: Greenhouse, Lever, Ashby, Workday, Oracle and SmartRecruiters boards, plus a headless browser for careers portals that load their jobs with JavaScript.</li>
+        <li>Each job gets a 0–100 match score from the skills in its title and description, the location (India, remote, or abroad with visa support) and the experience it asks for. Duplicates and old listings are dropped, and full-time and freelance work go in separate tabs.</li>
+        <li>Upload a resume and the server finds the skills in it and suggests profile changes. Nothing changes until I confirm, and the file never leaves the server.</li>
+        <li>Each application keeps its own timeline: applied, interview rounds with date and mode, round cleared, offer or rejection, notes and the next follow-up. A message draft is written for every job, ready to copy.</li>
+        <li>Works offline on phone and PC and syncs when online. Runs on a Raspberry Pi with no paid services: no AI API, rule-based scoring.</li>
+      </ul>
+      <div class="chips"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Playwright</span><span>React</span><span>TypeScript</span><span>IndexedDB (offline)</span><span>Capacitor (Android)</span><span>Docker</span></div>
+      <div class="links"><span class="private">🔒 Personal tool · screens shown with sample data · demo on request</span></div>
+    </div>
+  </article>
+
+  <article class="work">
     <div class="shot"><img src="img/solwatt-map.jpg" alt="Map of Thrissur with Solwatt project sites: pins coloured by capacity and bubbles showing how many sites and total KW in each area" loading="lazy" /></div>
     <div class="body">
       <div class="kind">Project map · Solwatt Power</div>
@@ -298,7 +321,7 @@
       <div class="svc">
         <h3>Automation &amp; scripts</h3>
         <p>Remove repetitive work: social media auto-posting, scheduled reports, data clean-up, Google Forms and Sheets helpers, GitHub Actions.</p>
-        <div class="eg">Like: GPS Form, daily app reports</div>
+        <div class="eg">Like: Job search tracker, GPS Form, daily app reports</div>
       </div>
       <div class="svc">
         <h3>Self-hosting &amp; servers</h3>
