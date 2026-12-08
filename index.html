@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Works · Cijo</title>
-<meta name="description" content="Websites and apps built for small businesses in Kerala: online shop, pre-order site, billing &amp; stock apps, a solar field app, project map." />
+<meta name="description" content="Websites and apps built for small businesses in Kerala: online shop, pre-order site, billing &amp; stock apps, solar field apps, project map." />
 <meta property="og:title" content="Works · Cijo" />
 <meta property="og:description" content="Websites and apps built for small businesses in Kerala." />
 <meta property="og:image" content="img/shop-home.jpg" />
@@ -104,8 +104,8 @@
     <p class="lede">Online shops, pre-order sites, billing and stock apps that work offline on phone, PC and Android, and maps
       that show work done. All of these are live and used every day.</p>
     <div class="stats">
-      <div><b>9</b><span>projects live</span></div>
-      <div><b>5</b><span>Android apps</span></div>
+      <div><b>10</b><span>projects live</span></div>
+      <div><b>6</b><span>Android apps</span></div>
       <div><b>Offline-first</b><span>syncs when online</span></div>
       <div><b>UPI</b><span>payments built in</span></div>
     </div>
@@ -120,10 +120,10 @@
 
   <article class="work">
     <div class="shot phones" tabindex="0" aria-label="Fabric Affair shop screens">
-      <figure><img src="img/shop-splash.jpg" alt="Silk reveal opening screen with the Fabric Affair name" loading="lazy" /><figcaption>Opening animation</figcaption></figure>
       <figure><img src="img/shop-home.jpg" alt="Shop home: search, categories and product photos with prices" loading="lazy" /><figcaption>Collection</figcaption></figure>
       <figure><img src="img/shop-product.jpg" alt="Product page with large photo, gallery, material and price" loading="lazy" /><figcaption>Product</figcaption></figure>
       <figure><img src="img/shop-cart.jpg" alt="Cart with shipping worked out and customer details, ordered on WhatsApp" loading="lazy" /><figcaption>Cart → WhatsApp</figcaption></figure>
+      <figure><img src="img/shop-chat.jpg" alt="Shop chatbot answering a delivery charge question and showing kurtis in size XL with photos and prices" loading="lazy" /><figcaption>AI chatbot</figcaption></figure>
     </div>
     <div class="body">
       <div class="kind">Online shop · Fabric Affair</div>
@@ -132,9 +132,10 @@
       <ul class="points">
         <li>Products, photos, prices and stock come live from the shop's own billing app. There's nothing to update twice.</li>
         <li>Search, categories, sizes and colours, plus a cart that orders straight on WhatsApp with shipping worked out.</li>
+        <li>New: an AI chatbot answers questions about products, sizes, stock and delivery, asked in English or Malayalam. It uses a small free AI model on the shop's own Raspberry Pi, replies only from the live product list and the shop's own policies, and hands over to WhatsApp when it isn't sure.</li>
         <li>An animated "silk reveal" opening screen and fast loading placeholders.</li>
       </ul>
-      <div class="chips"><span>React</span><span>TypeScript</span><span>Vite</span><span>GitHub Pages</span><span>Custom domain</span><span>WhatsApp ordering</span></div>
+      <div class="chips"><span>React</span><span>TypeScript</span><span>Vite</span><span>GitHub Pages</span><span>Custom domain</span><span>WhatsApp ordering</span><span>AI chatbot (Python · ONNX)</span></div>
       <div class="links"><a class="btn primary" href="https://fabricaffair.store" target="_blank" rel="noopener">Visit fabricaffair.store ↗</a></div>
     </div>
   </article>
@@ -272,6 +273,29 @@
   </article>
 
   <article class="work">
+    <div class="shot phones" tabindex="0" aria-label="Solwatt Customers screens (sample data)">
+      <figure><img src="img/swc-list.jpg" alt="Customer list with place, phone number and plant capacity, and one search bar (invented customers)" loading="lazy" /><figcaption>Customers</figcaption></figure>
+      <figure><img src="img/swc-search.jpg" alt="Typing part of a place name narrows the list to the matching customers" loading="lazy" /><figcaption>Search name, phone or place</figcaption></figure>
+      <figure><img src="img/swc-map.jpg" alt="Customer page: place, capacity, map with a pin, Navigate button, and tap-to-call phone number" loading="lazy" /><figcaption>Map, navigate &amp; call</figcaption></figure>
+      <figure><img src="img/swc-lock.jpg" alt="Password screen shown when the app opens" loading="lazy" /><figcaption>Password lock</figcaption></figure>
+    </div>
+    <div class="body">
+      <div class="kind">Field app · Solwatt Power · Android</div>
+      <h2>Solwatt Customers</h2>
+      <p>Solar technicians find any customer's site in seconds: search, see it on the map, then navigate or call with one tap.</p>
+      <ul class="points">
+        <li>One search bar for name, phone number or place. The customer list stays on the phone, so it works without internet.</li>
+        <li>Each customer opens with the plant capacity, a map preview, a Navigate button and tap-to-call numbers. Hold to copy a location or number.</li>
+        <li>The office keeps using its Excel sheet. Locations written in any style (Google Maps links, Plus Codes, degrees or decimals) are turned into exact map points automatically.</li>
+        <li>Syncs every morning or with the Sync button. If a sync fails, the last list stays available.</li>
+        <li>Read-only and password-protected, and the server locks out repeated wrong passwords.</li>
+      </ul>
+      <div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>OpenStreetMap</span><span>Offline data</span><span>Daily sync</span><span>Python</span><span>Docker</span></div>
+      <div class="links"><span class="private">🔒 Private company app · screens shown with sample data · demo on request</span></div>
+    </div>
+  </article>
+
+  <article class="work">
     <div class="shot phones" tabindex="0" aria-label="Job tracker screens (sample data)">
       <figure><img src="img/jobs-matches.jpg" alt="Full-time jobs list: each job with a match score, the skills that matched, Remote and visa tags, and Skip or Interested buttons" loading="lazy" /><figcaption>Daily matches</figcaption></figure>
       <figure><img src="img/jobs-detail.jpg" alt="Job page: title, company, match score 96, why it matched, and status buttons from Interested to Offer" loading="lazy" /><figcaption>Job &amp; status</figcaption></figure>
@@ -333,7 +357,7 @@
       <div class="svc">
         <h3>Android apps</h3>
         <p>Native Kotlin apps for field work: barcode and QR scanning, photos, offline data and Excel/CSV export.</p>
-        <div class="eg">Like: Solar Material Tracker</div>
+        <div class="eg">Like: Solar Material Tracker, Solwatt Customers</div>
       </div>
       <div class="svc">
         <h3>Maps &amp; dashboards</h3>
